@@ -1,5 +1,17 @@
 [
   {
+    "id": "kanartizzzt",
+    "name": "kan artizzzt",
+    "hue": [0.12, 328, 0.86],
+    "url": "https://artizzzt.msmr.co",
+    "title": [
+      { "label": "kan artizzzt", "url": "https://artizzzt.msmr.co" },
+      { "label": "GitHub", "url": "https://github.com/01msmr/kan-artizzzt" }
+    ],
+    "text": "spray graffiti on a poster in VR:\ncans, caps, stencils and tape.",
+    "tech": ["TypeScript", "three.js", "WebXR", "Vite", "Claude"]
+  },
+  {
     "id": "linktree",
     "name": "linktree",
     "hue": [0.15, 168, 0.82],

@@ -42,10 +42,20 @@ def tidy(d):
     return re.sub(r'-?\d+\.\d+', lambda m: (f'{float(m.group()):.2f}'.rstrip('0').rstrip('.') or '0'), d)
 
 
+_FONT = None
+
+
+def _font():
+    """Hanken Grotesk 600, einmal angelegt (word_path läuft hunderte Male; jedes Mal neu instanziieren kostete Minuten und viel Speicher)."""
+    global _FONT
+    if _FONT is None:
+        _FONT = instancer.instantiateVariableFont(TTFont(ROOT / 'fonts/hanken-grotesk-latin.woff2'), {'wght': 600})
+    return _FONT
+
+
 def word_path(text, size, tracking=-.065):
     """Umriss von text in Hanken Grotesk 600 als SVG-Pfad, Breite und Höhe (px)."""
-    font = TTFont(ROOT / 'fonts/hanken-grotesk-latin.woff2')
-    font = instancer.instantiateVariableFont(font, {'wght': 600})
+    font = _font()
     upm, cmap, gs = font['head'].unitsPerEm, font.getBestCmap(), font.getGlyphSet()
     sc, x, parts = size / upm, 0, []
     for ch in text:
