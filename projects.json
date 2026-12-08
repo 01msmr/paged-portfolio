@@ -61,9 +61,11 @@
     "title": [
       { "label": "afterworkphotos", "url": "https://afterworkphotos.com" },
       { "label": "Snap Cam", "url": "https://snap.afterworkphotos.com" },
-      { "label": "WebXR gallery", "url": "https://afterworkphotos.com/gallery/" }
+      { "label": "WebXR gallery", "url": "https://afterworkphotos.com/gallery/" },
+      { "label": "MR puzzle", "url": "https://afterworkphotos.com/puzzle/" },
+      { "label": "Puzzle on GitHub", "url": "https://github.com/01msmr/afterworkphotos-puzzle" }
     ],
-    "text": "square photos, shot by custom Snap Cam,\npublished straight away.\nLayouts for desktop, phone, tablet\nand a VR gallery.",
+    "text": "square photos, shot by custom Snap Cam,\npublished straight away.\nLayouts for desktop, phone, tablet,\na VR gallery and a mixed-reality\njigsaw puzzle.",
     "tech": ["HTML", "CSS", "Vanilla JS", "three.js", "Swift", "PHP", "GitHub Actions", "Claude"],
     "shot": "img/afterworkphotos.webp?v=2"
   },
